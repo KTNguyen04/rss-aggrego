@@ -38,6 +38,17 @@ cd sql/schema
 # goose postgres "postgres://<username>:<password>@<host>:<port>/<database>" up
 ```
 
+### 6. Configure environment variables
+
+Create a `.env` file in the project root with the following content:
+
+```env
+DATABASE_URL=postgres://<username>:<password>@<host>:<port>/<database>
+PORT=8080
+```
+
+Replace the placeholders with your actual database credentials and desired server port.
+
 ### 5. Build and run the server
 
 ```bash
