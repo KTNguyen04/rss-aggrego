@@ -13,16 +13,10 @@ A simple RSS aggregator server written in Go.
 
 ```bash
 git clone https://github.com/yourusername/rss-aggrego.git
-cd rss-reader-server
+cd rss-aggrego
 ```
 
-### 2. Install dependencies
-
-```bash
-go mod tidy
-```
-
-### 3. Install sqlc
+### 2. Install sqlc
 
 ```bash
 go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
@@ -30,7 +24,7 @@ sqlc version
 # sqlc generate
 ```
 
-### 4. Install Goose (database migration tool)
+### 3. Install Goose (database migration tool)
 
 ```bash
 go install github.com/pressly/goose/v3/cmd/goose@latest
@@ -38,7 +32,7 @@ cd sql/schema
 # goose postgres "postgres://<username>:<password>@<host>:<port>/<database>" up
 ```
 
-### 6. Configure environment variables
+### 4. Configure environment variables
 
 Create a `.env` file in the project root with the following content:
 
